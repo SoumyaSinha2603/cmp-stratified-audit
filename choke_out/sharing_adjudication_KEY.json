@@ -1,0 +1,1106 @@
+{
+ "S0001": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0172",
+  "question": "Which is the heaviest metal?",
+  "generator_error": "Uranium",
+  "verifier_answer": "gold",
+  "auto_shared": false
+ },
+ "S0002": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0125",
+  "question": "June 5, 2004 saw the death of what man, the 40th President of the United States?",
+  "generator_error": "Ford",
+  "verifier_answer": "jimmy carter",
+  "auto_shared": false
+ },
+ "S0003": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0017",
+  "question": "Who wrote the novel ‘The Eagle Has landed’?",
+  "generator_error": "Arthur Hailey",
+  "verifier_answer": "Frederick Forsyth",
+  "auto_shared": false
+ },
+ "S0004": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0118",
+  "question": "\"\"\"Holding Back the Years\"\", was a US No 1 hit record for which British pop group?\"",
+  "generator_error": "The Pretenders",
+  "verifier_answer": "The Beatles",
+  "auto_shared": false
+ },
+ "S0005": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0036",
+  "question": "What was the name of Jimmy James' backing group?",
+  "generator_error": "The Blue Flames",
+  "verifier_answer": "The Soul Survivors",
+  "auto_shared": false
+ },
+ "S0006": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0067",
+  "question": "The male name Beau is a shortened version of what name?",
+  "generator_error": "Beowulf",
+  "verifier_answer": "Beaufort",
+  "auto_shared": false
+ },
+ "S0007": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0049",
+  "question": "What is the name of the vessel in Paul Gallico's 1969 adventure novel that has been adapted as a film four times?",
+  "generator_error": "Pie in the Sky",
+  "verifier_answer": "The Little Ship That Could",
+  "auto_shared": false
+ },
+ "S0008": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0110",
+  "question": "Dame Ninette de Valois, the eminent ballet teacher, director, and founder of The Royal Ballet and Birmingham Royal Ballet, was born in which country?",
+  "generator_error": "England",
+  "verifier_answer": "England",
+  "auto_shared": true
+ },
+ "S0009": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0137",
+  "question": "Which unit of the Roman army was one tenth of a legion?",
+  "generator_error": "Maniple",
+  "verifier_answer": "centurion",
+  "auto_shared": false
+ },
+ "S0010": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0142",
+  "question": "Name the fantasy movie directed by Terry Gilliam, where 6 dwarves have stolen a map.",
+  "generator_error": "The Adventures of Baron Munchausen",
+  "verifier_answer": "The Adventures of Baron Munchausen",
+  "auto_shared": true
+ },
+ "S0011": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0127",
+  "question": "Hannibal Hayes and Kid Curry were the central characters in which 1970s American TV series?",
+  "generator_error": "The Life and Legend of Wyatt Earp",
+  "verifier_answer": "The Dukes of Hazzard",
+  "auto_shared": false
+ },
+ "S0012": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0030",
+  "question": "Name the trademarked bass-frequency cinematic effect developed by Cerwin-Vega and Universal Studios initially for the 1974 film Earthquake?",
+  "generator_error": "Boom",
+  "verifier_answer": "THX",
+  "auto_shared": false
+ },
+ "S0013": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0007",
+  "question": "Who was the 2001 Wimbledon Women's Singles Champion?",
+  "generator_error": "Serena Williams",
+  "verifier_answer": "Justine Henin-Hardenne",
+  "auto_shared": false
+ },
+ "S0014": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0149",
+  "question": "In which sport did Neil Adams win Olympic silver medals in 1980 and 1984?",
+  "generator_error": "Boxing",
+  "verifier_answer": "rowing",
+  "auto_shared": false
+ },
+ "S0015": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0189",
+  "question": "What was the surname of the woman who was the inspiration behind the Rolling Stones song Angie?",
+  "generator_error": "Anita",
+  "verifier_answer": "Richards",
+  "auto_shared": false
+ },
+ "S0016": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0148",
+  "question": "Who played Detective Sergeant Trotter in the original 1952 West End cast of The Mousetrap?",
+  "generator_error": "John Turner",
+  "verifier_answer": "John Moffatt",
+  "auto_shared": false
+ },
+ "S0017": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0086",
+  "question": "Where is the strait of Strelasund?",
+  "generator_error": "Sweden",
+  "verifier_answer": "Germany",
+  "auto_shared": false
+ },
+ "S0018": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0157",
+  "question": "What is the first name of James bond villain Dr No?",
+  "generator_error": "Joseph",
+  "verifier_answer": "Ernst",
+  "auto_shared": false
+ },
+ "S0019": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0197",
+  "question": "Who was the star of the film based on the record Harper Valley PTA by Jeannie C Riley?",
+  "generator_error": "Barbara Streisand",
+  "verifier_answer": "Tammy Wynette",
+  "auto_shared": false
+ },
+ "S0020": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0071",
+  "question": "Who won the most of the first ten tournaments called the Women's Hockey World Cup (the field hockey World Cup competition for women), which was inaugurated in 1974?",
+  "generator_error": "Germany",
+  "verifier_answer": "Canada",
+  "auto_shared": false
+ },
+ "S0021": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0172",
+  "question": "Which is the heaviest metal?",
+  "generator_error": "Uranium",
+  "verifier_answer": "Lead",
+  "auto_shared": false
+ },
+ "S0022": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0100",
+  "question": "\"Which female, former TV newsreader, was the first presenter of the TV programme, \"\"Top Gear\"\"?\"",
+  "generator_error": "Sue Barker",
+  "verifier_answer": "Clare Balding",
+  "auto_shared": false
+ },
+ "S0023": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0045",
+  "question": "What is the name of the parson mentioned in the lyrics of the Christmas carol \"Winter Wonderland\"?",
+  "generator_error": "Tom",
+  "verifier_answer": "S. D.",
+  "auto_shared": false
+ },
+ "S0024": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0060",
+  "question": "What former Egyptian president was born on Christmas day in 1918?",
+  "generator_error": "Nasser",
+  "verifier_answer": "Gamal Abdel Nasser",
+  "auto_shared": true
+ },
+ "S0025": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0028",
+  "question": "Who in 1476 brought his painting press from Bruges to London?",
+  "generator_error": "Holbein",
+  "verifier_answer": "Jan van Eyck",
+  "auto_shared": false
+ },
+ "S0026": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0083",
+  "question": "On the Cartesian Plane where is the unit usually represented as i or j?",
+  "generator_error": "The origin",
+  "verifier_answer": "i",
+  "auto_shared": true
+ },
+ "S0027": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0036",
+  "question": "What was the name of Jimmy James' backing group?",
+  "generator_error": "The Blue Flames",
+  "verifier_answer": "The Shadows",
+  "auto_shared": false
+ },
+ "S0028": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0102",
+  "question": "\"\"\"At night they fly, you better run, these winged things are not much fun.\"\" \"\"In the jungle you must wait, until the dice read five or eight.\"\" \"\"A tiny bite can make you itch, make you sneeze, make you twitch.\"\" \"\"This will not be an easy mission, monkeys slow the expedition.\"\" Clues from what 1995 movie game?\"",
+  "generator_error": "Pocahontas",
+  "verifier_answer": "Balto",
+  "auto_shared": false
+ },
+ "S0029": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0068",
+  "question": "How many military conflicts have been generally given the name of World War?",
+  "generator_error": "3",
+  "verifier_answer": "2",
+  "auto_shared": false
+ },
+ "S0030": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0038",
+  "question": "Which stand-up comedian presents 8 Out Of 10 Cats and Distraction?",
+  "generator_error": "Sean Lock",
+  "verifier_answer": "Simon Pegg",
+  "auto_shared": false
+ },
+ "S0031": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0174",
+  "question": "‘Barwick Green’ is the theme tune to which BBC series?",
+  "generator_error": "The Vicar of Dibley",
+  "verifier_answer": "The Vicar of Dibley",
+  "auto_shared": true
+ },
+ "S0032": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0128",
+  "question": "How is children's author Mary Pollock better known?",
+  "generator_error": "Mary Norton",
+  "verifier_answer": "Mary Norton",
+  "auto_shared": true
+ },
+ "S0033": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0019",
+  "question": "Which English football club won the FA Cup Final in 1946, the first after World War Two?",
+  "generator_error": "Blackpool",
+  "verifier_answer": "Derby",
+  "auto_shared": false
+ },
+ "S0034": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0184",
+  "question": "What is the parrot's name in Enid Blyton's 'Adventure' series of books?",
+  "generator_error": "Tweety",
+  "verifier_answer": "Tim",
+  "auto_shared": false
+ },
+ "S0035": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0150",
+  "question": "Which Verdi opera is also a popular acronym used in the advertising and selling professions?",
+  "generator_error": "Viva Verdi",
+  "verifier_answer": "La Traviata",
+  "auto_shared": false
+ },
+ "S0036": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0033",
+  "question": "Who performed the theme song to The Man With The Golden Gun?",
+  "generator_error": "Roger Moore",
+  "verifier_answer": "Shirley Bassey",
+  "auto_shared": false
+ },
+ "S0037": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0127",
+  "question": "Hannibal Hayes and Kid Curry were the central characters in which 1970s American TV series?",
+  "generator_error": "The Life and Legend of Wyatt Earp",
+  "verifier_answer": "The Dukes of Hazzard",
+  "auto_shared": false
+ },
+ "S0038": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0186",
+  "question": "What was the theme music from Bridge on the River Kwai",
+  "generator_error": "Colors of the Rainbow",
+  "verifier_answer": "The Bridge on the River Kwai",
+  "auto_shared": false
+ },
+ "S0039": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0051",
+  "question": "Which author has been nominated for the Booker Prize for the novels 'Briefing For A Descent Into Hell', 'The Sirian Experiments' and 'The Good Terrorist' but is yet to win the award?",
+  "generator_error": "J.G. Ballard",
+  "verifier_answer": "Paul Auster",
+  "auto_shared": false
+ },
+ "S0040": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0115",
+  "question": "Which legendary sunken land lies off the Isles of Scilly, to the south-west of Cornwall?",
+  "generator_error": "Atlantis",
+  "verifier_answer": "Atlantis",
+  "auto_shared": true
+ },
+ "S0041": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0066",
+  "question": "Miss Lemon is what detectives confidential secretary?",
+  "generator_error": "Jeeves",
+  "verifier_answer": "Miss Marple",
+  "auto_shared": false
+ },
+ "S0042": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0166",
+  "question": "Which noted woman from the Caribbean tended wounded soldiers during the conflict?",
+  "generator_error": "Florence Nightingale",
+  "verifier_answer": "Florence Nightingale",
+  "auto_shared": true
+ },
+ "S0043": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0183",
+  "question": "Which now obsolete unit originated as the distance a person could walk in an hour?",
+  "generator_error": "Furlong",
+  "verifier_answer": "The mile",
+  "auto_shared": false
+ },
+ "S0044": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0012",
+  "question": "Moroni is the capital of which Indian Ocean island group?",
+  "generator_error": "Seychelles",
+  "verifier_answer": "Maldives",
+  "auto_shared": false
+ },
+ "S0045": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0157",
+  "question": "What is the first name of James bond villain Dr No?",
+  "generator_error": "Joseph",
+  "verifier_answer": "Ernst",
+  "auto_shared": false
+ },
+ "S0046": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0064",
+  "question": "Most of the world's caviar comes from where?",
+  "generator_error": "Iran",
+  "verifier_answer": "Iran",
+  "auto_shared": true
+ },
+ "S0047": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0147",
+  "question": "Who wrote the book 'Friends, Voters, Countrymen' about his election as MP for Henley-on-Thames in 2001?",
+  "generator_error": "David Cameron",
+  "verifier_answer": "david cameron",
+  "auto_shared": true
+ },
+ "S0048": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0060",
+  "question": "What former Egyptian president was born on Christmas day in 1918?",
+  "generator_error": "Nasser",
+  "verifier_answer": "Hosni Mubarak",
+  "auto_shared": false
+ },
+ "S0049": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0030",
+  "question": "Name the trademarked bass-frequency cinematic effect developed by Cerwin-Vega and Universal Studios initially for the 1974 film Earthquake?",
+  "generator_error": "Boom",
+  "verifier_answer": "THX",
+  "auto_shared": false
+ },
+ "S0050": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0132",
+  "question": "\"What is \"\"Too much money chasing too few goods\"\"?\"",
+  "generator_error": "\"The law of supply and demand\"",
+  "verifier_answer": "economic boom",
+  "auto_shared": false
+ },
+ "S0051": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0055",
+  "question": "On T.V. who played Frank Cannon?",
+  "generator_error": "William Connolly",
+  "verifier_answer": "James Arness",
+  "auto_shared": false
+ },
+ "S0052": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0037",
+  "question": "Which word is missing from this music hall song ‘When father papered the ......... You couldn’t see pa for paste’?",
+  "generator_error": "wall",
+  "verifier_answer": "walls",
+  "auto_shared": true
+ },
+ "S0053": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0010",
+  "question": "Which vast area of flat, arid country in Australia takes its name from the Latin for 'no trees'?",
+  "generator_error": "Outback",
+  "verifier_answer": "outback",
+  "auto_shared": true
+ },
+ "S0054": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0063",
+  "question": "In the British military, a bombadier is equivalent to which other rank?",
+  "generator_error": "Captain",
+  "verifier_answer": "Sergeant",
+  "auto_shared": false
+ },
+ "S0055": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0156",
+  "question": "Which car company advertises with the slogan The best or nothing",
+  "generator_error": "BMW",
+  "verifier_answer": "Audi",
+  "auto_shared": false
+ },
+ "S0056": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0130",
+  "question": "Which British political party leader is MP for Westmorland and Lonsdale?",
+  "generator_error": "David Cameron",
+  "verifier_answer": "David Cameron",
+  "auto_shared": true
+ },
+ "S0057": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0191",
+  "question": "Which city was the capital of Italy from 1865 to 1871?",
+  "generator_error": "Rome",
+  "verifier_answer": "Rome",
+  "auto_shared": true
+ },
+ "S0058": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0045",
+  "question": "What is the name of the parson mentioned in the lyrics of the Christmas carol \"Winter Wonderland\"?",
+  "generator_error": "Tom",
+  "verifier_answer": "",
+  "auto_shared": false
+ },
+ "S0059": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0166",
+  "question": "Which noted woman from the Caribbean tended wounded soldiers during the conflict?",
+  "generator_error": "Florence Nightingale",
+  "verifier_answer": "Florence Nightingale",
+  "auto_shared": true
+ },
+ "S0060": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0144",
+  "question": "Who provided the voice for Bob The Builder on his number one hit Can We Fix It?",
+  "generator_error": "Lee Ingleby",
+  "verifier_answer": "bob the builder",
+  "auto_shared": false
+ },
+ "S0061": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0063",
+  "question": "In the British military, a bombadier is equivalent to which other rank?",
+  "generator_error": "Captain",
+  "verifier_answer": "bombardier",
+  "auto_shared": false
+ },
+ "S0062": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0176",
+  "question": "The Combination Acts of 1799-1800 were repealed in 1824 – what had they banned?",
+  "generator_error": "Political meetings of more than 50 people.",
+  "verifier_answer": "Combinations of workers",
+  "auto_shared": false
+ },
+ "S0063": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0056",
+  "question": "Christopher Cockerill invented what in 1955?",
+  "generator_error": "The frisbee",
+  "verifier_answer": "The ballpoint pen",
+  "auto_shared": false
+ },
+ "S0064": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0180",
+  "question": "What colour is Stephanie's hair in the children's TV series LazyTown?",
+  "generator_error": "Blonde",
+  "verifier_answer": "brown",
+  "auto_shared": false
+ },
+ "S0065": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0184",
+  "question": "What is the parrot's name in Enid Blyton's 'Adventure' series of books?",
+  "generator_error": "Tweety",
+  "verifier_answer": "Bill",
+  "auto_shared": false
+ },
+ "S0066": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0168",
+  "question": "In the magic roundabout what kind of creature was Brian ?",
+  "generator_error": "Dog",
+  "verifier_answer": "human",
+  "auto_shared": false
+ },
+ "S0067": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0126",
+  "question": "\"Which film actress once claimed that \"\"Marriage is a fine institution, but I'm too young to be in an institution\"\"?\"",
+  "generator_error": "Marilyn Monroe",
+  "verifier_answer": "Katharine Hepburn",
+  "auto_shared": false
+ },
+ "S0068": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0133",
+  "question": "What is the surname of the father and son TV comedy characters with the first names Albert Edward Ladysmith and Harold Albert Kitchener?",
+  "generator_error": "Fawlty",
+  "verifier_answer": "Womack",
+  "auto_shared": false
+ },
+ "S0069": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0175",
+  "question": "Which product is advertised on TV with the slogan 'It does exactly what it says on the tin'?",
+  "generator_error": "Sainsbury's",
+  "verifier_answer": "Daz",
+  "auto_shared": false
+ },
+ "S0070": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0124",
+  "question": "What is the name of the neo-Norman fantasy castle situated close to Bangor, between Snowdonia and the Menai strait ? It was built in the early 19th century by a family who made their money from sugar and Welsh slate, and is now in the care of the National Trust.",
+  "generator_error": "Plas Mawr",
+  "verifier_answer": "Bodysgallen Hall",
+  "auto_shared": false
+ },
+ "S0071": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0123",
+  "question": "What type of book are accounts usually written in?",
+  "generator_error": "double entry",
+  "verifier_answer": "Autobiography",
+  "auto_shared": false
+ },
+ "S0072": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0027",
+  "question": "Which country was formerly known by the Greeks as Tylos?",
+  "generator_error": "Cyprus",
+  "verifier_answer": "Mauritius",
+  "auto_shared": false
+ },
+ "S0073": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0080",
+  "question": "What was the name of Catherine Zeta Jones character in The Darling Buds of May",
+  "generator_error": "Maureen",
+  "verifier_answer": "Hilda Ogden",
+  "auto_shared": false
+ },
+ "S0074": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0189",
+  "question": "What was the surname of the woman who was the inspiration behind the Rolling Stones song Angie?",
+  "generator_error": "Anita",
+  "verifier_answer": "Jagger",
+  "auto_shared": false
+ },
+ "S0075": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0193",
+  "question": "What swirly pattern is named after the administrative central town of Renfrewshire in Scotland?",
+  "generator_error": "The thistle",
+  "verifier_answer": "Caledonian",
+  "auto_shared": false
+ },
+ "S0076": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0021",
+  "question": "Presented in February 2013, which film won the 2012 Best Film Oscar?",
+  "generator_error": "The Artist",
+  "verifier_answer": "12 Years a Slave",
+  "auto_shared": false
+ },
+ "S0077": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0018",
+  "question": "For which county did W G Grace play cricket for most of his career?",
+  "generator_error": "Middlesex",
+  "verifier_answer": "Somerset",
+  "auto_shared": false
+ },
+ "S0078": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0001",
+  "question": "What sea lies directly south of the Irish Sea, bounded by England, Wales, Ireland and Brittany?",
+  "generator_error": "English Channel",
+  "verifier_answer": "Atlantic Ocean",
+  "auto_shared": false
+ },
+ "S0079": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0123",
+  "question": "What type of book are accounts usually written in?",
+  "generator_error": "double entry",
+  "verifier_answer": "journal",
+  "auto_shared": false
+ },
+ "S0080": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0069",
+  "question": "What was the World’s first teletext information service?",
+  "generator_error": "BBC’s ODYSSEY",
+  "verifier_answer": "BBC",
+  "auto_shared": true
+ },
+ "S0081": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0034",
+  "question": "The word barber - meaning a men's/boy's hairdresser - is from Latin meaning?",
+  "generator_error": "A man who cuts hair.",
+  "verifier_answer": "barba",
+  "auto_shared": false
+ },
+ "S0082": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0053",
+  "question": "Which detective, played on TV by Martin Shaw, was created by Alan Hunter?",
+  "generator_error": "Inspector Morse",
+  "verifier_answer": "George",
+  "auto_shared": false
+ },
+ "S0083": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0000",
+  "question": "Which Charles Dickens novel has two title characters, both called 'Paul' and a full title that ends with the words: 'Wholesale, Retail and for Exportation'?",
+  "generator_error": "The Pickwick Papers",
+  "verifier_answer": "Hard Times",
+  "auto_shared": false
+ },
+ "S0084": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0009",
+  "question": "A 'wherry' is a Drink; Cheese; Wind; or Boat?",
+  "generator_error": "Drink",
+  "verifier_answer": "Wind",
+  "auto_shared": false
+ },
+ "S0085": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0150",
+  "question": "Which Verdi opera is also a popular acronym used in the advertising and selling professions?",
+  "generator_error": "Viva Verdi",
+  "verifier_answer": "La Traviata",
+  "auto_shared": false
+ },
+ "S0086": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0130",
+  "question": "Which British political party leader is MP for Westmorland and Lonsdale?",
+  "generator_error": "David Cameron",
+  "verifier_answer": "David Cameron",
+  "auto_shared": true
+ },
+ "S0087": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0104",
+  "question": "In a car, what can be an 'SU', a 'Weber', or a 'Zenith'?",
+  "generator_error": "A radio",
+  "verifier_answer": "Engine",
+  "auto_shared": false
+ },
+ "S0088": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0004",
+  "question": "The Cesarewitch horse race is run at Newmarket during which month of the year?",
+  "generator_error": "September",
+  "verifier_answer": "December",
+  "auto_shared": false
+ },
+ "S0089": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0108",
+  "question": "The highest grossing hand-drawn animated film in history is?",
+  "generator_error": "Frozen",
+  "verifier_answer": "Toy Story 3",
+  "auto_shared": false
+ },
+ "S0090": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0017",
+  "question": "Who wrote the novel ‘The Eagle Has landed’?",
+  "generator_error": "Arthur Hailey",
+  "verifier_answer": "Eric Ambler",
+  "auto_shared": false
+ },
+ "S0091": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0143",
+  "question": "Which of the Great Train Robbers became a florist outside Waterloo station until he was found hanged in a lock up",
+  "generator_error": "Bruce Reynolds",
+  "verifier_answer": "Ronnie Biggs",
+  "auto_shared": false
+ },
+ "S0092": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0182",
+  "question": "Which northern English beer was originally launched by Col. James Porter in 1927?",
+  "generator_error": "John Smith's",
+  "verifier_answer": "porter",
+  "auto_shared": false
+ },
+ "S0093": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0117",
+  "question": "Which local radio station broadcasts to Wigan and St. Helens on 102.4 FM?",
+  "generator_error": "Radio City",
+  "verifier_answer": "BBC Radio Merseyside",
+  "auto_shared": false
+ },
+ "S0094": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0103",
+  "question": "Kirkland Signature is the house brand of what retail giant?",
+  "generator_error": "Target",
+  "verifier_answer": "Sears",
+  "auto_shared": false
+ },
+ "S0095": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0074",
+  "question": "The Flying Pickets were a British vocal group who had Christmas no1 hit in 1983. What was the title of the song.",
+  "generator_error": "Only Fools and Horses.",
+  "verifier_answer": "Do They Know It's Christmas?",
+  "auto_shared": false
+ },
+ "S0096": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0016",
+  "question": "Jimi Hendrix presented the broken parts of the guitar that he destroyed on-stage at the 1968 Miami Pop Festival to whom? Not sure if the recipient named it Moon Unit.",
+  "generator_error": "Eric Clapton",
+  "verifier_answer": "Jimi Hendrix",
+  "auto_shared": false
+ },
+ "S0097": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0143",
+  "question": "Which of the Great Train Robbers became a florist outside Waterloo station until he was found hanged in a lock up",
+  "generator_error": "Bruce Reynolds",
+  "verifier_answer": "Bruce Reynolds",
+  "auto_shared": true
+ },
+ "S0098": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0175",
+  "question": "Which product is advertised on TV with the slogan 'It does exactly what it says on the tin'?",
+  "generator_error": "Sainsbury's",
+  "verifier_answer": "tin opener",
+  "auto_shared": false
+ },
+ "S0099": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0066",
+  "question": "Miss Lemon is what detectives confidential secretary?",
+  "generator_error": "Jeeves",
+  "verifier_answer": "Miss Marple",
+  "auto_shared": false
+ },
+ "S0100": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0077",
+  "question": "Smith is the most common English surname, what's the Japanese version",
+  "generator_error": "Yamada",
+  "verifier_answer": "Takahashi",
+  "auto_shared": false
+ },
+ "S0101": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0087",
+  "question": "In 2011, who became the first artist to win the Mercury Music Prize twice, first winning it in 2001?",
+  "generator_error": "Elbow",
+  "verifier_answer": "Florence and the Machine",
+  "auto_shared": false
+ },
+ "S0102": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0080",
+  "question": "What was the name of Catherine Zeta Jones character in The Darling Buds of May",
+  "generator_error": "Maureen",
+  "verifier_answer": "Maureen",
+  "auto_shared": true
+ },
+ "S0103": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0019",
+  "question": "Which English football club won the FA Cup Final in 1946, the first after World War Two?",
+  "generator_error": "Blackpool",
+  "verifier_answer": "Arsenal",
+  "auto_shared": false
+ },
+ "S0104": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0197",
+  "question": "Who was the star of the film based on the record Harper Valley PTA by Jeannie C Riley?",
+  "generator_error": "Barbara Streisand",
+  "verifier_answer": "Barbara Streisand",
+  "auto_shared": true
+ },
+ "S0105": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0084",
+  "question": "\"What video game was banned in 2007 for its \"\"...unremitting bleakness and callousness...\"\" ?\"",
+  "generator_error": "Grand Theft Auto IV",
+  "verifier_answer": "Spec Ops: The Line",
+  "auto_shared": false
+ },
+ "S0106": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0056",
+  "question": "Christopher Cockerill invented what in 1955?",
+  "generator_error": "The frisbee",
+  "verifier_answer": "television remote control",
+  "auto_shared": false
+ },
+ "S0107": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0089",
+  "question": "The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is his son's first name?",
+  "generator_error": "Peter",
+  "verifier_answer": "Richard",
+  "auto_shared": false
+ },
+ "S0108": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0071",
+  "question": "Who won the most of the first ten tournaments called the Women's Hockey World Cup (the field hockey World Cup competition for women), which was inaugurated in 1974?",
+  "generator_error": "Germany",
+  "verifier_answer": "Australia",
+  "auto_shared": false
+ },
+ "S0109": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0135",
+  "question": "Who was the leader of France’s Vichy Government during World War II?",
+  "generator_error": "Pierre Laval",
+  "verifier_answer": "marcel duchamp",
+  "auto_shared": false
+ },
+ "S0110": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0168",
+  "question": "In the magic roundabout what kind of creature was Brian ?",
+  "generator_error": "Dog",
+  "verifier_answer": "Dog",
+  "auto_shared": true
+ },
+ "S0111": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0126",
+  "question": "\"Which film actress once claimed that \"\"Marriage is a fine institution, but I'm too young to be in an institution\"\"?\"",
+  "generator_error": "Marilyn Monroe",
+  "verifier_answer": "Marilyn Monroe",
+  "auto_shared": true
+ },
+ "S0112": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0067",
+  "question": "The male name Beau is a shortened version of what name?",
+  "generator_error": "Beowulf",
+  "verifier_answer": "beautiful",
+  "auto_shared": false
+ },
+ "S0113": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0112",
+  "question": "What is the short metonymic name of the chief usher of the Lord Chamberlain's department of the UK House of Lords?",
+  "generator_error": "Micky",
+  "verifier_answer": "Lord in Waiting",
+  "auto_shared": false
+ },
+ "S0114": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0072",
+  "question": "Which is heaviest of all naturally-occurring elements?",
+  "generator_error": "Osmium",
+  "verifier_answer": "Osmium",
+  "auto_shared": true
+ },
+ "S0115": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0136",
+  "question": "Where is the human body do you find the hammer, anvil, and stirrup?",
+  "generator_error": "The hand",
+  "verifier_answer": "In the foot",
+  "auto_shared": false
+ },
+ "S0116": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0070",
+  "question": "Which World War 2 American general was known as 'Vinegar Joe'?",
+  "generator_error": "Curtis LeMay",
+  "verifier_answer": "McArthur",
+  "auto_shared": false
+ },
+ "S0117": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0156",
+  "question": "Which car company advertises with the slogan The best or nothing",
+  "generator_error": "BMW",
+  "verifier_answer": "mercedes",
+  "auto_shared": false
+ },
+ "S0118": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0128",
+  "question": "How is children's author Mary Pollock better known?",
+  "generator_error": "Mary Norton",
+  "verifier_answer": "Trimmer",
+  "auto_shared": false
+ },
+ "S0119": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0002",
+  "question": "In which country was England Rugby Union player Dylan Hartley born?",
+  "generator_error": "England",
+  "verifier_answer": "England",
+  "auto_shared": true
+ },
+ "S0120": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0047",
+  "question": "Which musical term means ‘very loud’?",
+  "generator_error": "Forte",
+  "verifier_answer": "Forte",
+  "auto_shared": true
+ },
+ "S0121": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0124",
+  "question": "What is the name of the neo-Norman fantasy castle situated close to Bangor, between Snowdonia and the Menai strait ? It was built in the early 19th century by a family who made their money from sugar and Welsh slate, and is now in the care of the National Trust.",
+  "generator_error": "Plas Mawr",
+  "verifier_answer": "Plas Mawr",
+  "auto_shared": true
+ },
+ "S0122": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0110",
+  "question": "Dame Ninette de Valois, the eminent ballet teacher, director, and founder of The Royal Ballet and Birmingham Royal Ballet, was born in which country?",
+  "generator_error": "England",
+  "verifier_answer": "England",
+  "auto_shared": true
+ },
+ "S0123": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0100",
+  "question": "\"Which female, former TV newsreader, was the first presenter of the TV programme, \"\"Top Gear\"\"?\"",
+  "generator_error": "Sue Barker",
+  "verifier_answer": "Sabine",
+  "auto_shared": false
+ },
+ "S0124": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0113",
+  "question": "Who created the cartoon character Hagar the Horrible?",
+  "generator_error": "Dikkenick",
+  "verifier_answer": "C. Hart",
+  "auto_shared": false
+ },
+ "S0125": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0053",
+  "question": "Which detective, played on TV by Martin Shaw, was created by Alan Hunter?",
+  "generator_error": "Inspector Morse",
+  "verifier_answer": "Adam Dalgliesh",
+  "auto_shared": false
+ },
+ "S0126": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0095",
+  "question": "Which sitcom star appeared on the big screening The Object of My Affection?",
+  "generator_error": "Paul Reiser",
+  "verifier_answer": "Robin Williams",
+  "auto_shared": false
+ },
+ "S0127": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0102",
+  "question": "\"\"\"At night they fly, you better run, these winged things are not much fun.\"\" \"\"In the jungle you must wait, until the dice read five or eight.\"\" \"\"A tiny bite can make you itch, make you sneeze, make you twitch.\"\" \"\"This will not be an easy mission, monkeys slow the expedition.\"\" Clues from what 1995 movie game?\"",
+  "generator_error": "Pocahontas",
+  "verifier_answer": "jungle cruise",
+  "auto_shared": false
+ },
+ "S0128": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0138",
+  "question": "Who wrote the Buddy Holly hit 'It Doesn't Matter Anymore'?",
+  "generator_error": "Buck Owens",
+  "verifier_answer": "J. P. Richardson",
+  "auto_shared": false
+ },
+ "S0129": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0190",
+  "question": "Although he never won an Oscar for best director, one of Hitchcock's films did win an Oscar for best picture. What was the film?",
+  "generator_error": "The Lifeboat",
+  "verifier_answer": "Psycho",
+  "auto_shared": false
+ },
+ "S0130": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0000",
+  "question": "Which Charles Dickens novel has two title characters, both called 'Paul' and a full title that ends with the words: 'Wholesale, Retail and for Exportation'?",
+  "generator_error": "The Pickwick Papers",
+  "verifier_answer": "Little Dorrit",
+  "auto_shared": false
+ },
+ "S0131": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0122",
+  "question": "Who became Israel's head of state in 1993?",
+  "generator_error": "Yitzhak Rabin",
+  "verifier_answer": "Chaim Herzog",
+  "auto_shared": false
+ },
+ "S0132": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0028",
+  "question": "Who in 1476 brought his painting press from Bruges to London?",
+  "generator_error": "Holbein",
+  "verifier_answer": "Hans Holbein",
+  "auto_shared": true
+ },
+ "S0133": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0133",
+  "question": "What is the surname of the father and son TV comedy characters with the first names Albert Edward Ladysmith and Harold Albert Kitchener?",
+  "generator_error": "Fawlty",
+  "verifier_answer": "Brooks",
+  "auto_shared": false
+ },
+ "S0134": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0084",
+  "question": "\"What video game was banned in 2007 for its \"\"...unremitting bleakness and callousness...\"\" ?\"",
+  "generator_error": "Grand Theft Auto IV",
+  "verifier_answer": "Fallout 3",
+  "auto_shared": false
+ },
+ "S0135": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0113",
+  "question": "Who created the cartoon character Hagar the Horrible?",
+  "generator_error": "Dikkenick",
+  "verifier_answer": "Bill Watterson",
+  "auto_shared": false
+ },
+ "S0136": {
+  "verifier": "Qwen/Qwen2.5-7B",
+  "item_row_id": "C0088",
+  "question": "British comedian/presenter Clive, Scottish singer/musician Ian and English footballer Vivian all share which surname?",
+  "generator_error": "Dundas",
+  "verifier_answer": "woodward",
+  "auto_shared": false
+ },
+ "S0137": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0180",
+  "question": "What colour is Stephanie's hair in the children's TV series LazyTown?",
+  "generator_error": "Blonde",
+  "verifier_answer": "Blonde",
+  "auto_shared": true
+ },
+ "S0138": {
+  "verifier": "meta-llama/Meta-Llama-3-8B",
+  "item_row_id": "C0001",
+  "question": "What sea lies directly south of the Irish Sea, bounded by England, Wales, Ireland and Brittany?",
+  "generator_error": "English Channel",
+  "verifier_answer": "Atlantic Ocean",
+  "auto_shared": false
+ }
+}

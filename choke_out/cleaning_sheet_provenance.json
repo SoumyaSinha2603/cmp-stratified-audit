@@ -1,0 +1,11 @@
+{
+  "pilot_raw": 48,
+  "expansion_raw": 192,
+  "c1_pilot_dropped": 3,
+  "c1_expansion_dropped": 13,
+  "c2_duplicates_dropped": 23,
+  "n_candidates": 201,
+  "n_from_pilot": 43,
+  "n_from_expansion": 158,
+  "shuffle_seed": 0
+}

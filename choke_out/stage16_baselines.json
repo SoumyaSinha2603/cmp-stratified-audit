@@ -1,0 +1,61 @@
+{
+ "design": "corrected per PREREG A10 CORRECTION 1: score the generator's own answer; wrong-questions = HK- (own answer = err), right-questions = HK+ (own unprompted answer = cor)",
+ "n_wrong": 500,
+ "n_right": 152,
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 0,
+  "type": "percentile"
+ },
+ "conventions": {
+  "raw_own_answer": "scores the generator's own answer string as produced (nll_cor / ent_cor) \u2014 reproduces RESULTS_DRAFT \u00a77.4",
+  "best_alias": "scores min over the canonical alias set \u2014 the paper's declared primary convention elsewhere (\u00a77.1, \u00a78.8)"
+ },
+ "reproduces_results_draft_7_4": true,
+ "results": {
+  "raw_own_answer": {
+   "G-PPL": [
+    0.5469605263157895,
+    0.5001575657894737,
+    0.5935661184210527
+   ],
+   "G-Ent": [
+    0.5530131578947368,
+    0.5051575657894737,
+    0.5993819078947369
+   ],
+   "CMP-Qwen2.5-7B": [
+    0.5714736842105264,
+    0.5221302631578947,
+    0.6214473684210526
+   ],
+   "CMP-Meta-Llama-3-8B": [
+    0.6798421052631579,
+    0.6330779605263158,
+    0.7247769736842105
+   ]
+  },
+  "best_alias": {
+   "G-PPL": [
+    0.34742105263157896,
+    0.2967625,
+    0.39878519736842094
+   ],
+   "G-Ent": [
+    0.5477894736842105,
+    0.5010917763157895,
+    0.5938684210526316
+   ],
+   "CMP-Qwen2.5-7B": [
+    0.5316842105263158,
+    0.48294671052631577,
+    0.5801223684210526
+   ],
+   "CMP-Meta-Llama-3-8B": [
+    0.5466315789473685,
+    0.49552335526315794,
+    0.598697697368421
+   ]
+  }
+ }
+}

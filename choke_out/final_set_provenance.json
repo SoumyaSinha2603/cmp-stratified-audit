@@ -1,0 +1,22 @@
+{
+  "n_candidates": 201,
+  "n_clean": 152,
+  "n_dropped": 49,
+  "survival": 0.7562189054726368,
+  "n_pilot": 34,
+  "n_expansion": 118,
+  "drop_codes": {
+    "D1": 14,
+    "D2": 15,
+    "D3": 4,
+    "D4": 6,
+    "D5": 9,
+    "D6": 1
+  },
+  "hk_minus_pool": 1318,
+  "hallucination_field": "modal_wrong_clean (uniform; see header note)",
+  "intercoder_n": 40,
+  "intercoder_agreement": 0.95,
+  "intercoder_kappa": 0.867,
+  "pilot_vs_expansion_survival_p": 0.553
+}

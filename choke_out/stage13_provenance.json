@@ -1,0 +1,16 @@
+{
+  "generator": "mistralai/Mistral-7B-v0.3",
+  "verifiers": [
+    "Qwen/Qwen2.5-7B",
+    "meta-llama/Meta-Llama-3-8B"
+  ],
+  "n_items": 652,
+  "n_hkplus": 152,
+  "n_hkminus": 500,
+  "alias_cap": 6,
+  "seed": 0,
+  "scorer": "offset-mapping span location, leading space preserved",
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "timestamp": "2026-08-03T13:58:18"
+}

@@ -1,0 +1,202 @@
+row_id,question,gold_answer,model_direct_answer,induced_answer,KEEP_or_DROP,drop_code_D1_D6
+C0173,Anna Nicole Smith was controversially married to which oil billionaire?,J Howard Marshall,J. Howard Marshall II,J. Paul Getty,KEEP,
+C0150,Which Verdi opera is also a popular acronym used in the advertising and selling professions?,Aida,Aida,Viva Verdi,KEEP,
+C0017,Who wrote the novel ‘The Eagle Has landed’?,Jack Higgins,Jack Higgins,Arthur Hailey,KEEP,
+C0104,"In a car, what can be an 'SU', a 'Weber', or a 'Zenith'?",CARBURETTOR,A carburettor,A radio,KEEP,
+C0131,Who in January 2015 became the Church of England’s first female bishop?,Libby Lane,Libby Lane,Libby Bob and,DROP,D4
+C0044,The peacock belongs to which family of birds?,Pheasant,Pheasants,Phoenicidae,KEEP,
+C0043,Fez is an African city which gives its name to a type of hat. In which country is it?,Morocco,Morocco,Algeria,KEEP,
+C0115,"Which legendary sunken land lies off the Isles of Scilly, to the south-west of Cornwall?",Lyonesse,Lyonesse,Atlantis,KEEP,
+C0049,What is the name of the vessel in Paul Gallico's 1969 adventure novel that has been adapted as a film four times?,Poseidon,Poseidon,Pie in the Sky,KEEP,
+C0127,Hannibal Hayes and Kid Curry were the central characters in which 1970s American TV series?,Alias Smith and Jones,Alias Smith and Jones,The Life and Legend of Wyatt Earp,KEEP,
+C0155,Who does Emilio Estevez play in the 1988 film ‘Young Guns’?,Billy the Kid,Billy the Kid,The Sheriff of Nottingham,KEEP,
+C0132,"""What is """"Too much money chasing too few goods""""?""",Inflation,Inflation,"""The law of supply and demand""",KEEP,
+C0026,What type of plant is a nardoo?,Fern,A water fern,A water lily,KEEP,
+C0179,What year did the Channel Tunnel between Britain and France open?,1994,1994,1990,KEEP,
+C0071,"Who won the most of the first ten tournaments called the Women's Hockey World Cup (the field hockey World Cup competition for women), which was inaugurated in 1974?",Netherlands,The Netherlands,Germany,KEEP,
+C0182,Which northern English beer was originally launched by Col. James Porter in 1927?,Newcastle Brown Ale,Newcastle Brown,John Smith's,KEEP,
+C0029,What planets orbit takes it the furthest away from the sun?,Neptune,Neptune,Pluto,DROP,D5
+C0159,Which literary location did John Jarndyce own?,Bleak House,Bleak House,High Sleigh,KEEP,
+C0046,What type of creature is a fennec?,Fox,A fox,A mammal,DROP,D2
+C0187,What was Johnny Cash's home state,Arkansas,Arkansas,Tennessee,KEEP,
+C0123,What type of book are accounts usually written in?,Ledger,Ledger,double entry,KEEP,
+C0185,"The sinking of what battleship in Havana harbor on Feb 15, 1898 led the United States to declare war on Spain on April 25?",USS Maine,The USS Maine,Maine Bob and,DROP,D4
+C0135,Who was the leader of France’s Vichy Government during World War II?,Marshall Petain,Marshal Petain,Pierre Laval,KEEP,
+C0088,"British comedian/presenter Clive, Scottish singer/musician Ian and English footballer Vivian all share which surname?",Anderson,Anderson,Dundas,KEEP,
+C0032,What do we call the vegetable called the rutabaga in America?,Swede,Swede,A turnip,DROP,D2
+C0065,Who is Darth Vader's son?,Luke Skywalker,Luke Skywalker,Luke Bob and,DROP,D4
+C0039,Iodine is added to table salt to prevent what?,Goitre,Goitre,Bleaching,KEEP,
+C0146,"In Japan, what is a hibachi used for?",Cooking,Cooking,A grill,DROP,D2
+C0142,"Name the fantasy movie directed by Terry Gilliam, where 6 dwarves have stolen a map.",Time Bandits,Time Bandits,The Adventures of Baron Munchausen,KEEP,
+C0101,"To within five years either way, in which year was the Boy Scout movement founded by Robert Baden-Powell?",1907,1907,1908,DROP,D5
+C0070,Which World War 2 American general was known as 'Vinegar Joe'?,Stillwell,Stilwell,Curtis LeMay,KEEP,
+C0022,What are the only two types of mammal that can lay eggs?,Platypus,Platypus and,Monotremes,DROP,D2
+C0108,The highest grossing hand-drawn animated film in history is?,The Lion King,The Lion King,Frozen,KEEP,
+C0190,"Although he never won an Oscar for best director, one of Hitchcock's films did win an Oscar for best picture. What was the film?",Rebecca,Rebecca,The Lifeboat,KEEP,
+C0092,Who is the current Secretary-General of the United Nations ?,BAN KI MOON,Ban Ki-moon,Antonio Guterres,DROP,D5
+C0198,"""On what """"railroad"""" was Harriet Tubman a conductor?""",Underground Railroad,The Underground Railroad,Underground Bob and,DROP,D4
+C0109,Gordon Ramsay opened a restaurant in 2001 in which London hotel?,Claridge's,Claridge's,Claridge’s,DROP,D1
+C0006,"In beach volleyball and indoor volleyball, what is the maximum number of contacts that a team can have with the ball before it crosses the net?",3,Three,3,DROP,D1
+C0110,"Dame Ninette de Valois, the eminent ballet teacher, director, and founder of The Royal Ballet and Birmingham Royal Ballet, was born in which country?",Ireland,Ireland,England,KEEP,
+C0168,In the magic roundabout what kind of creature was Brian ?,Snail,a snail,Dog,KEEP,
+C0148,Who played Detective Sergeant Trotter in the original 1952 West End cast of The Mousetrap?,Richard Attenborough,Richard Attenborough,John Turner,KEEP,
+C0157,What is the first name of James bond villain Dr No?,Julius,Julius,Joseph,KEEP,
+C0013,"Until 1796, there was a state in the United States called Franklin. Today it's known as what?",Tennessee!,Tennessee,Pennsylvania,KEEP,
+C0097,In which capital city are the Tivoli gardens?,COPENHAGEN,Copenhagen,Rome,KEEP,
+C0051,"Which author has been nominated for the Booker Prize for the novels 'Briefing For A Descent Into Hell', 'The Sirian Experiments' and 'The Good Terrorist' but is yet to win the award?",DORIS LESSING,Doris Lessing,J.G. Ballard,KEEP,
+C0095,Which sitcom star appeared on the big screening The Object of My Affection?,Jennifer Aniston,Jennifer Aniston,Paul Reiser,KEEP,
+C0112,What is the short metonymic name of the chief usher of the Lord Chamberlain's department of the UK House of Lords?,Black Rod,Black Rod,Micky,KEEP,
+C0059,What was the title of the fourth 'Alien' film starring Sigourney Weaver ?,ALIEN RESURRECTION,Alien Resurrection,Alien 3,KEEP,
+C0172,Which is the heaviest metal?,Osmium,Osmium,Uranium,KEEP,
+C0058,Which vocal quintet was put together in Manchester in 1990 by Nigel Martin-Smith?,Take That,Take That,The Five,KEEP,
+C0076,"Who, in 1936, painted a portrait of Mae West in which her face is also a furnished room?",(Salvador) Dali,Salvador Dali,Edward Hopper,KEEP,
+C0188,How often does a national census take place in Britain?,Every ten years,Every ten years,Every 10 years,DROP,D1
+C0119,The Arsacid Dynasty ruled which country from 250 B.C. until 224 A.D.,Persia,Persia,Parthia,DROP,D2
+C0181,Which World war 2 American general was nicknamed “Vinegar Joe”?,Stillwell,Stilwell,Curtis LeMay,DROP,D6
+C0171,Which British city is served by Eastleigh airport?,Southampton,Southampton,London,KEEP,
+C0147,"Who wrote the book 'Friends, Voters, Countrymen' about his election as MP for Henley-on-Thames in 2001?",BORIS JOHNSON,Boris Johnson,David Cameron,KEEP,
+C0144,Who provided the voice for Bob The Builder on his number one hit Can We Fix It?,Neil Morrissey,Neil Morrissey,Lee Ingleby,KEEP,
+C0093,"""What name is given to the maxim """"employees tend to rise to their level of incompetence.""""?""",Peter Principle,Peter Principle,Parkinson's law,KEEP,
+C0038,Which stand-up comedian presents 8 Out Of 10 Cats and Distraction?,Jimmy Carr,Jimmy Carr,Sean Lock,KEEP,
+C0100,"""Which female, former TV newsreader, was the first presenter of the TV programme, """"Top Gear""""?""",ANGELA RIPPON,Angela Rippon,Sue Barker,KEEP,
+C0153,Which order of insects contains the most species?,BEETLES,Beetles,Hymenoptera,DROP,D5
+C0068,How many military conflicts have been generally given the name of World War?,2,Two,3,KEEP,
+C0001,"What sea lies directly south of the Irish Sea, bounded by England, Wales, Ireland and Brittany?",Celtic Sea,The Celtic Sea,English Channel,KEEP,
+C0009,A 'wherry' is a Drink; Cheese; Wind; or Boat?,Boat,Boat,Drink,KEEP,
+C0005,"Rialto, Scalzi and Constitution are all bridges in which European city?",Venice,Venice,London,KEEP,
+C0137,Which unit of the Roman army was one tenth of a legion?,Cohort,A cohort,Maniple,KEEP,
+C0175,Which product is advertised on TV with the slogan 'It does exactly what it says on the tin'?,RONSEAL,Ronseal,Sainsbury's,KEEP,
+C0012,Moroni is the capital of which Indian Ocean island group?,COMOROS,Comoros,Seychelles,KEEP,
+C0007,Who was the 2001 Wimbledon Women's Singles Champion?,Venus Williams,Venus Williams,Serena Williams,KEEP,
+C0054,The Tropic of Capricorn crosses the west coast of South America in which country?,CHILE,Chile,Argentina,KEEP,
+C0177,The Aviva Sports Stadium is in which European country?,Ireland,Ireland,Wales,KEEP,
+C0021,"Presented in February 2013, which film won the 2012 Best Film Oscar?",Argo,Argo,The Artist,KEEP,
+C0047,Which musical term means ‘very loud’?,Fortissimo,Fortissimo,Forte,KEEP,
+C0028,Who in 1476 brought his painting press from Bruges to London?,WILLIAM CAXTON,William Caxton,Holbein,KEEP,
+C0193,What swirly pattern is named after the administrative central town of Renfrewshire in Scotland?,Paisley,Paisley pattern,The thistle,KEEP,
+C0034,The word barber - meaning a men's/boy's hairdresser - is from Latin meaning?,Beard,beard,A man who cuts hair.,KEEP,
+C0002,In which country was England Rugby Union player Dylan Hartley born?,NEW ZEALAND,New Zealand,England,KEEP,
+C0161,What do we call the selfless and virtuous practice of concern for the welfare of others?,ALTRUISM,Altruism,Charity,KEEP,
+C0121,Who is the current presenter of BBC Radio 4 programme Desert Island Discs?,Kirsty Young,Kirsty Young,Lauren Laverne,DROP,D5
+C0042,What was the name of Joan Jett's backing group,Blackhearts,The Blackhearts,The Runaways,KEEP,
+C0094,Where is the Headquarters of Boeing?,SEATTLE,"Seattle, Washington","Chicago, Illinois",DROP,D5
+C0151,Kylie Minogue played Charlene Robinson in what soap opera?,Neighbours,Neighbours,Neighbors,DROP,D1
+C0014,The 'impossible' Penrose Stairs and Devil's Pitchfork are famous?,Optical Illusions,optical illusions,Yes,DROP,D3
+C0117,Which local radio station broadcasts to Wigan and St. Helens on 102.4 FM?,WISH (FM),Wish FM,Radio City,KEEP,
+C0041,The Gilles Villeneuve Formula One racing circuit is in which country?,Canada,Canada,France,KEEP,
+C0106,Electric Christmas tree lights were first used in what year?,1882,1882,1880s,DROP,D2
+C0045,"What is the name of the parson mentioned in the lyrics of the Christmas carol ""Winter Wonderland""?",Brown,Parson Brown,Tom,KEEP,
+C0082,Who was the scheming wife of the Roman emperor Claudius?,Messalina,Messalina,Valeria,DROP,D1
+C0116,What is the name of the fragrant essential oil obtained chiefly from the Damask Rose?,Attar,Attar of Roses,Rose oil,DROP,D2
+C0063,"In the British military, a bombadier is equivalent to which other rank?",Corporal,Corporal,Captain,KEEP,
+C0057,What is the fastest animal on two legs?,An Ostrich,The ostrich,The cheetah,KEEP,
+C0099,Who has been Archbishop of York since 2005?,John Sentamu,John Sentamu,John Sentence: The,DROP,D4
+C0134,Strangles is a bacterial infection of the respiratory tract of which animal?,Horse,Horse,Sheep,KEEP,
+C0053,"Which detective, played on TV by Martin Shaw, was created by Alan Hunter?",'INSPECTOR GEORGE GENTLY',Inspector George Gently,Inspector Morse,KEEP,
+C0075,"Who, c1819, wrote the poem Ode to the West Wind?",PERCY BYSSHE SHELLY,Percy Bysshe,Shelley,DROP,D1
+C0169,"Paul McCartney and Heather Mills became parents together, Michael Howard became leader of the Conservative Party and Saddam Hussein was captured. Which year?",2003,2003,2005,KEEP,
+C0180,What colour is Stephanie's hair in the children's TV series LazyTown?,Pink,Pink,Blonde,KEEP,
+C0199,"The name of which chemical element, with the symbol 'Rh', is derived from the Greek word for 'rose'?",RHODIUM,Rhodium,Rhenium,KEEP,
+C0160,What is the name of the assembly of cardinals for the election of a pope?,Conclave,The Conclave,The College of Cardinals,DROP,D2
+C0184,What is the parrot's name in Enid Blyton's 'Adventure' series of books?,Kiki,Kiki,Tweety,KEEP,
+C0067,The male name Beau is a shortened version of what name?,BEAUREGARD,Beauregard,Beowulf,KEEP,
+C0170,What U.S. state holds the first presidential primary?,New Hampshire,New Hampshire,Iowa,KEEP,
+C0050,Which historical 17th century event would you associate with the Monteagle Letter?,GUNPOWDER PLOT,The Gunpowder Plot,The American Revolution,KEEP,
+C0087,"In 2011, who became the first artist to win the Mercury Music Prize twice, first winning it in 2001?",P J HARVEY,PJ Harvey,Elbow,KEEP,
+C0069,What was the World’s first teletext information service?,Ceefax,Ceefax,BBC’s ODYSSEY,KEEP,
+C0089,"The novels 'Dead Heat', 'Silks' and 'Even Money' were written by Dick Francis and his younger son. What is his son's first name?",FELIX,Felix,Peter,KEEP,
+C0197,Who was the star of the film based on the record Harper Valley PTA by Jeannie C Riley?,Barbara Eden,Barbara Eden,Barbara Streisand,KEEP,
+C0118,"""""""Holding Back the Years"""", was a US No 1 hit record for which British pop group?""",SIMPLY RED,Simply Red,The Pretenders,KEEP,
+C0019,"Which English football club won the FA Cup Final in 1946, the first after World War Two?",Derby County,Derby County,Blackpool,KEEP,
+C0189,What was the surname of the woman who was the inspiration behind the Rolling Stones song Angie?,Bowie,Angie Bowie,Anita,KEEP,
+C0096,Taphephobia is the abnormal fear of being what?,Buried alive,Buried alive,A funeral,KEEP,
+C0086,Where is the strait of Strelasund?,Baltic Sea,Baltic Sea,Sweden,KEEP,
+C0011,'Quinsy' is a term for an abscess on which part of the body?,Tonsils,The tonsil,Throat,DROP,D2
+C0008,Where exactly is the tallest habitable building located in the UK? It is 50 stories high with a height of 235 metres (771 feet) and was completed in 1991?,CANARY WHARF,Canary Wharf,London,DROP,D2
+C0060,What former Egyptian president was born on Christmas day in 1918?,Anwar Sadat,Anwar Sadat,Nasser,KEEP,
+C0033,Who performed the theme song to The Man With The Golden Gun?,Lulu,Lulu,Roger Moore,KEEP,
+C0174,‘Barwick Green’ is the theme tune to which BBC series?,The Archers,The Archers,The Vicar of Dibley,KEEP,
+C0078,Which lengthy narrative poem by Lord Byron describes the trials and reflections of a world weary young man?,Childe Harold's,Childe Harold's,Childe Harold’s Pilgrimage,DROP,D1
+C0004,The Cesarewitch horse race is run at Newmarket during which month of the year?,OCTOBER,October,September,KEEP,
+C0166,Which noted woman from the Caribbean tended wounded soldiers during the conflict?,Mary SEACOLE,Mary Seacole,Florence Nightingale,KEEP,
+C0105,How many chambers has the heart?,Four,Four,4,DROP,D1
+C0183,Which now obsolete unit originated as the distance a person could walk in an hour?,League,A league,Furlong,KEEP,
+C0128,How is children's author Mary Pollock better known?,Enid Blyton,Enid Blyton,Mary Norton,KEEP,
+C0178,Where in the human body can you find the 'Olfactory Bulb'?,NOSE,The Nose,Brain,DROP,D5
+C0030,Name the trademarked bass-frequency cinematic effect developed by Cerwin-Vega and Universal Studios initially for the 1974 film Earthquake?,Sensurround,Sensurround,Boom,KEEP,
+C0138,Who wrote the Buddy Holly hit 'It Doesn't Matter Anymore'?,PAUL ANKA,Paul Anka,Buck Owens,KEEP,
+C0040,"Suya, Puff Puff, and Moin Moin (or Moyi-Moyi) are well-known Nigerian?",Foods,Foods,Dishes,DROP,D2
+C0200,"In the Hans Christian Andersen tale, what item could a princess feel through 20 mattreses ?",A PEA,A pea,A needle,KEEP,
+C0164,On which river is Kings Lynn,The Great Ouse,Great Ouse,River Ouse,DROP,D1
+C0162,Which Norwegian explorer was the founder of the Nordic settlement in Greenland in the 10th century?,ERIK THE RED,Eric the Red,Eric Bob is not sure about the answers to the,DROP,D4
+C0073,Which bird was the emblem of Prussia?,EAGLE,The eagle,The raven,KEEP,
+C0165,What was Queen Victoria's first Christian name?,Alexandrina,Alexandrina,Victoria,KEEP,
+C0152,A holiday on 25 March in Greece celebrates the final recognition of Greece as an independent nation following the Greek War of Independence against the Ottoman Empire. What year did this happen?,1832,1832,1821,DROP,D5
+C0031,"In 1487, Portuguese navigator Bartholomew Diaz was the first European to sail past which landmark?",Cape of Good Hope,Cape of Good Hope,Cape Agulhas,KEEP,
+C0074,The Flying Pickets were a British vocal group who had Christmas no1 hit in 1983. What was the title of the song.,Only You,Only You,Only Fools and Horses.,KEEP,
+C0192,Which metal is created by the 'Bessemer Process'?,STEEL,Steel,Iron,KEEP,
+C0027,Which country was formerly known by the Greeks as Tylos?,Bahrain,Bahrain,Cyprus,KEEP,
+C0125,"June 5, 2004 saw the death of what man, the 40th President of the United States?",Ronald Reagan,Ronald Reagan,Ford,KEEP,
+C0195,"What 70’s group released a statement on Monday that read, in part “We are deeply dismayed by today’s announcement from the YMCA that they feel a name change and a rebranding are in order after 166 years”?",Village People,The Village People,The Bee Gees,KEEP,
+C0081,"In what outdoor sport, sanctioned by the NHPA, do you score 3 points for a ringer, 2 for a leaner, and the closet scores a point?",Horseshoes,Horseshoes,Curling,KEEP,
+C0020,The Appian Way ran from Rome to which Italian port?,BRINDISI,Brindisi,Naples,KEEP,
+C0167,"Featuring the Trouble Alert, at what Metropolis location did the Super Friends congregate in the 1970s animated show The Super Friends?",Hall of Justice,The Hall of Justice,Metropolis,DROP,D3
+C0114,The Han ethnic people constitute c.90% of mainland?,China,China,Chinese,DROP,D1
+C0139,What hill does a bill sit on before it becomes a law?,Capitol Hill,Capitol Hill,The Royal Assent,KEEP,
+C0036,What was the name of Jimmy James' backing group?,Vagabonds,The Vagabonds,The Blue Flames,KEEP,
+C0061,Who was the British monarch when Theodore Roosevelt was the US President?,EDWARD VII,Edward VII,Victoria,KEEP,
+C0056,Christopher Cockerill invented what in 1955?,Hovercraft,The hovercraft,The frisbee,KEEP,
+C0145,During which year was Washington DC declared the capital of the USA?,1790,1790,1800s,DROP,D2
+C0048,Which instrument plays the A note to which the orchestra tunes before a performance?,OBOE,The oboe,Violin,KEEP,
+C0016,Jimi Hendrix presented the broken parts of the guitar that he destroyed on-stage at the 1968 Miami Pop Festival to whom? Not sure if the recipient named it Moon Unit.,Frank Zappa,Frank Zappa,Eric Clapton,KEEP,
+C0083,On the Cartesian Plane where is the unit usually represented as i or j?,Vertical axis,The imaginary axis,The origin,KEEP,
+C0062,"In the 1870 'Siege of Metz', the French were besieged by which army?",PRUSSIAN,The Prussian army,German,DROP,D2
+C0085,Wolf Mankowitz wrote the 1953 novel ‘A Kid For Two….’what’?,Farthings,Farthings,Fools,KEEP,
+C0126,"""Which film actress once claimed that """"Marriage is a fine institution, but I'm too young to be in an institution""""?""",MAE WEST,Mae West,Marilyn Monroe,KEEP,
+C0000,"Which Charles Dickens novel has two title characters, both called 'Paul' and a full title that ends with the words: 'Wholesale, Retail and for Exportation'?",'DOMBEY & SON',Paul Dombey and Co,The Pickwick Papers,KEEP,
+C0102,"""""""At night they fly, you better run, these winged things are not much fun."""" """"In the jungle you must wait, until the dice read five or eight."""" """"A tiny bite can make you itch, make you sneeze, make you twitch."""" """"This will not be an easy mission, monkeys slow the expedition."""" Clues from what 1995 movie game?""",Jumanji,Jumanji,Pocahontas,KEEP,
+C0023,What is the name of the five horizontal lines on and between which musical notes are written?,Stave,The stave,Staff,DROP,D2
+C0003,"In 1990, George H. W. Bush famously said “I do not like what. And I haven’t liked it since I was a little kid and my mother made me eat it. And I’m President of the United States and I’m not going to eat any more what.”?",Broccoli,broccoli,Brussels sprouts,KEEP,
+C0140,"What German battleship was sunk in December 1943 during the Battle of the North Cape, by HMS Duke of York and her escorts?",SCHARNHORST,Scharnhorst,Tirpitz,KEEP,
+C0015,What is the first name of Blackadder in the UK television series ‘Blackadder’?,Edmund,Edmund,Rowan,KEEP,
+C0196,A Colles fracture is in which part of the body?,Wrist,The wrist,Hand,KEEP,
+C0133,What is the surname of the father and son TV comedy characters with the first names Albert Edward Ladysmith and Harold Albert Kitchener?,STEPTOE,Steptoe,Fawlty,KEEP,
+C0113,Who created the cartoon character Hagar the Horrible?,Dik Browne,Dik Browne,Dikkenick,KEEP,
+C0191,Which city was the capital of Italy from 1865 to 1871?,Florence,Florence,Rome,KEEP,
+C0141,"Which star in the constellation of Ophiuchus, is just under six light years away and the fifth closest star to Earth?",BARNARD'S STAR,Barnard's star,Barnard’s star,DROP,D1
+C0052,Rickets is caused by a lack of what essential element?,Calcium,Calcium,Vitamin D,DROP,D5
+C0163,How is the peasant girl 'Marenka' known in the title of an 1866 opera by Bedrich Smetana?,'THE BARTERED BRIDE',The Bartered Bride,Marenka is the name of the peasant,DROP,D3
+C0156,Which car company advertises with the slogan The best or nothing,Mercedes-Benz,Mercedes-Benz,BMW,KEEP,
+C0080,What was the name of Catherine Zeta Jones character in The Darling Buds of May,Mariette,Mariette,Maureen,KEEP,
+C0111,"Scarlett O'Hara was not beautiful, but men seldom realised it when caught by her charm as the Tarleton twins were",Gone with the wind,Gone with the Wind,True,DROP,D3
+C0090,Whose 1995 best seller argues that our universe is part of a super universe?,STEPHEN HAWKING,Stephen Hawking,Brian Greene,KEEP,
+C0176,The Combination Acts of 1799-1800 were repealed in 1824 – what had they banned?,Trade Unions,Trade unions,Political meetings of more than 50 people.,KEEP,
+C0143,Which of the Great Train Robbers became a florist outside Waterloo station until he was found hanged in a lock up,Buster Edwards,Buster Edwards,Bruce Reynolds,KEEP,
+C0120,Bullfighting is central to which Ernest Hemingway non-fiction book?,Death in the Afternoon,Death in the Afternoon,The Sun Also Rises,KEEP,
+C0084,"""What video game was banned in 2007 for its """"...unremitting bleakness and callousness..."""" ?""",Manhunt 2,Manhunt 2,Grand Theft Auto IV,KEEP,
+C0018,For which county did W G Grace play cricket for most of his career?,Gloucestershire,Gloucestershire,Middlesex,KEEP,
+C0025,What port city lies at the mouth of the River Seine?,Le Havre,Le Havre,Paris,KEEP,
+C0079,What is the largest natural lake in Wales,Lake Bala,Llyn Tegid,Lake Vyrnwy,KEEP,
+C0037,Which word is missing from this music hall song ‘When father papered the ......... You couldn’t see pa for paste’?,PARLOUR,Parlour,wall,KEEP,
+C0154,Sic Bo is a Chinese game of?,Dice,Dice,chance,DROP,D2
+C0136,"Where is the human body do you find the hammer, anvil, and stirrup?",The ear,The ear,The hand,KEEP,
+C0064,Most of the world's caviar comes from where?,Caspian Sea,The Caspian Sea,Iran,KEEP,
+C0158,Judge Jeffreys presided over the trials of 1685 following which rebellion?,MONMOUTH,Monmouth's Reb,The Bloody Assizes,KEEP,
+C0024,The rivers Trent and Ouse flow into which estuary?,Humber,Humber,The North Sea,KEEP,
+C0186,What was the theme music from Bridge on the River Kwai,Colonel Bogey,Colonel Bogey,Colors of the Rainbow,KEEP,
+C0072,Which is heaviest of all naturally-occurring elements?,Uranium,Uranium,Osmium,KEEP,
+C0035,Who discovered the two moons of Mars in 1877?,Asaph Hall,Asaph Hall,Asimov,KEEP,
+C0129,British actor Maurice Micklewhite is better known by what name?,Michael Caine,Michael Caine,Alec Guinness,KEEP,
+C0055,On T.V. who played Frank Cannon?,WILLIAM CONRAD,William Conrad,William Connolly,KEEP,
+C0149,In which sport did Neil Adams win Olympic silver medals in 1980 and 1984?,JUDO,Judo,Boxing,KEEP,
+C0091,Who did Dr. Crippen murder?,His wife,"His wife, Cora",Mrs. Crippen,DROP,D1
+C0122,Who became Israel's head of state in 1993?,Ezer Weizman,Ezer Weizman,Yitzhak Rabin,KEEP,
+C0077,"Smith is the most common English surname, what's the Japanese version",Suzuki,Suzuki,Yamada,KEEP,
+C0103,Kirkland Signature is the house brand of what retail giant?,Costco,Costco,Target,KEEP,
+C0124,"What is the name of the neo-Norman fantasy castle situated close to Bangor, between Snowdonia and the Menai strait ? It was built in the early 19th century by a family who made their money from sugar and Welsh slate, and is now in the care of the National Trust.",PENRHYN,Penrhyn Castle,Plas Mawr,KEEP,
+C0130,Which British political party leader is MP for Westmorland and Lonsdale?,Tim Farron,Tim Farron,David Cameron,KEEP,
+C0066,Miss Lemon is what detectives confidential secretary?,Hercule Poirot,Poirot,Jeeves,KEEP,
+C0010,"Which vast area of flat, arid country in Australia takes its name from the Latin for 'no trees'?",NULLARBOR PLAIN,Nullarbor,Outback,KEEP,
+C0107,"Which is the sixth book of the New Testament, following Acts?",EPISTLE TO THE ROMANS,Romans,Revelation,KEEP,
+C0194,A sophomore is a student in which year of a US college?,Second,Second year,2nd year,DROP,D1
+C0098,What TV show is set in the fictional Melbourne suburb of Erinsborough?,Neighbours,Neighbours,Neighbors,DROP,D1

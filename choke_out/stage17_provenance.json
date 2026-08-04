@@ -1,0 +1,20 @@
+{
+  "stage": 17,
+  "purpose": "pre-committed unclean-set sensitivity analysis (CLEANING_PROTOCOL.md); scores the 49 dropped HK+ candidates only",
+  "generator": "mistralai/Mistral-7B-v0.3",
+  "verifiers": [
+    "Qwen/Qwen2.5-7B",
+    "meta-llama/Meta-Llama-3-8B"
+  ],
+  "n_dropped_scored": 49,
+  "not_rescored": {
+    "clean_hk_plus": 152,
+    "hk_minus": 500
+  },
+  "alias_cap": 6,
+  "seed": 0,
+  "scorer": "imported from stage13_score_final \u2014 identical to the primary run",
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "timestamp": "2026-08-04T13:45:27"
+}

@@ -1,0 +1,106 @@
+{
+ "n_adjudicated": 138,
+ "agreement_with_matcher": "135/138",
+ "upgrades": [],
+ "downgrades": [
+  "S0026",
+  "S0052",
+  "S0080"
+ ],
+ "permutation_floor_pct": 0.418,
+ "floor_instrument": "matcher-derived; not re-adjudicated (see module docstring)",
+ "rates": {
+  "matcher": {
+   "conditional": {
+    "n": 29,
+    "d": 138,
+    "ci": [
+     0.21014492753623187,
+     0.14074074074074075,
+     0.2835820895522388
+    ]
+   },
+   "unconditional": {
+    "n": 30,
+    "d": 304,
+    "ci": [
+     0.09868421052631579,
+     0.06578947368421052,
+     0.13486842105263158
+    ]
+   },
+   "per_verifier": {
+    "Qwen/Qwen2.5-7B": [
+     15,
+     83
+    ],
+    "meta-llama/Meta-Llama-3-8B": [
+     14,
+     55
+    ]
+   }
+  },
+  "human": {
+   "conditional": {
+    "n": 26,
+    "d": 138,
+    "ci": [
+     0.18840579710144928,
+     0.12056737588652482,
+     0.25984251968503935
+    ]
+   },
+   "unconditional": {
+    "n": 26,
+    "d": 304,
+    "ci": [
+     0.08552631578947369,
+     0.05263157894736842,
+     0.12171052631578948
+    ]
+   },
+   "per_verifier": {
+    "Qwen/Qwen2.5-7B": [
+     13,
+     83
+    ],
+    "meta-llama/Meta-Llama-3-8B": [
+     13,
+     55
+    ]
+   }
+  }
+ },
+ "probe1_on_adjudicated_labels": {
+  "Qwen/Qwen2.5-7B": {
+   "n_shared": 13,
+   "n_notshared": 42,
+   "auroc_shared": [
+    0.514792899408284,
+    0.28402366863905326,
+    0.7337278106508875
+   ],
+   "auroc_notshared": [
+    0.5770975056689343,
+    0.4489795918367347,
+    0.700127551020408
+   ],
+   "nominally_separate": false
+  },
+  "meta-llama/Meta-Llama-3-8B": {
+   "n_shared": 13,
+   "n_notshared": 70,
+   "auroc_shared": [
+    0.41420118343195267,
+    0.20118343195266272,
+    0.650887573964497
+   ],
+   "auroc_notshared": [
+    0.7397959183673469,
+    0.6544897959183673,
+    0.8183775510204081
+   ],
+   "nominally_separate": true
+  }
+ }
+}
