@@ -120,6 +120,24 @@ difference.
 | `cleaning_sheet_second_coder_v2.xlsx` | The second coder's independent 40-row sample |
 | `*_provenance.json` | Run metadata: models, seeds, counts, environment |
 
+## Pre-registration and protocols
+
+`prereg/` holds the three governing documents, anonymised for review. Each is provided as both
+markdown, which renders in the browser, and PDF.
+
+| File | What it is |
+|---|---|
+| `PROPOSAL_CMP_Stress_Test_ANON` | The original study proposal, fixed before the experiments were run |
+| `PREREG_Stage5_Reanalysis_ANON` | The re-analysis pre-registration: hypotheses, endpoints and their interpretations, plus the full amendment log A1–A11, six of which record reversals of the authors' own conclusions |
+| `CLEANING_PROTOCOL_ANON` | The candidate-cleaning rules D1–D6, fixed before any expansion candidate was generated, and the pre-committed sensitivity rule reported in Appendix A |
+
+Only the author's name has been replaced; nothing else was changed. The originals, with their
+filesystem timestamps, are retained by the author and released with the full pipeline on
+acceptance. Neither pre-registration was posted to a timestamping service — the proposal
+predates the experiments and the re-analysis document predates only the re-analysis it governs,
+so both are honest as filesystem artifacts, but registering them now would be backdating. The
+paper says so in the same terms.
+
 ## Verifying the blind protocols
 
 Two claims in the paper are procedural rather than numerical, and both are checkable here.
@@ -138,8 +156,8 @@ with identical rule codes on all nine mutual drops.
 `pipeline_reference/` contains the generation and scoring scripts for reference only. They
 require a GPU, model weights and a dataset download, and are **not runnable from this
 repository as-is**. They are provided so the construction can be read, not re-executed. The
-full pipeline, the pre-registration documents and the coding protocols will be released
-publicly on acceptance.
+full runnable pipeline will be released publicly on acceptance. The pre-registration documents
+and the cleaning protocol are in `prereg/` above.
 
 ## A note on the code
 
