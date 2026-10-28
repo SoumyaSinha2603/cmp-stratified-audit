@@ -1,0 +1,15 @@
+{
+ "n_error_events": 138,
+ "seed_indeterminacy": 20260915,
+ "seed_washout": 20260916,
+ "n_washout": 40,
+ "withheld": [
+  "auto_shared",
+  "verifier identity",
+  "gold answer",
+  "all NLL quantities",
+  "first-pass human label"
+ ],
+ "preflag_is_advisory": true,
+ "note": "Anchoring reduction, not blinding: the coder has seen these rows before."
+}

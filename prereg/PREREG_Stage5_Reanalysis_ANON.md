@@ -162,6 +162,320 @@ decides G2. Therefore:
 
 ## 7. Post-hoc amendments
 
+### A14 — 2026-10-28. Intra-coder washout recode, specified before coding.
+
+**WRITTEN BEFORE THE RECODE EXISTS.** Verified 2026-10-28: `washout_sheet.csv` is unmodified since
+its creation on 2026-09-15, `same_entity_YN` is empty on all 40 rows, and no
+`washout_sheet_completed.csv` exists. No recode label, agreement count or κ has been computed by
+anyone. Drafted 2026-10-05; the only changes since are the resolution of §1 and the replacement of
+two hard-coded day counts with values taken from the actual recode date (§7), both made before any
+recode exists.
+
+**PURPOSE.** The third bound in the Limitations' answer-equivalence paragraph: does the written
+criterion carry the decision when the same coder applies it again? This is a **reliability check on
+the existing adjudication. It is not a re-adjudication** and it cannot change any label.
+
+**§1 CRITERION — decided 2026-10-28 by the author: §5.1 UNCHANGED.** The recode applies the
+pre-registered §5.1 criterion exactly as the first pass applied it, with grammatical number
+unspecified. A11 set a standing rule that grammatical number must be specified before any future
+adjudication. That rule is read as governing any *new* adjudication pass — for instance, if the
+third verifier's or the verifier–verifier rows are ever hand-adjudicated — and not a replication
+of an existing pass. A11's own reasoning supports this reading: "retrofitting the criterion would
+misrepresent the protocol that was actually applied." A recode under an amended criterion would
+measure criterion change plus coder drift, and κ would no longer test the protocol that produced
+the 18.8%. **This is a deliberate interpretation of A11, recorded before coding, and it is disclosed
+as such.**
+
+**§2 SHEET.** `phase1/worksheets/washout_sheet.csv`: a random 40 of the 138 error events, seed
+20260916, generated 2026-09-15, in the original blind column convention. Withheld: the screen label,
+verifier identity, gold answer, every NLL quantity, and the coder's first-pass label. Row IDs
+verified on 2026-10-05 not to leak verifier identity (65 verifier switches along ID order, the value
+random order gives).
+
+**§3 PROTOCOL.** One sitting. `Y` or `N` in every row; a blank is invalid and is re-examined before
+any statistic is computed, as in the original protocol. Revision within the sitting is allowed; once
+the file is saved as `washout_sheet_completed.csv`, it is final. The coder works on a copy, leaving
+the issued sheet unmodified for integrity checking, and does not open the first-pass labels, the
+screen key, the completed indeterminacy sheet, or the manuscript's §4.3 and Limitations during
+coding.
+
+**§4 STATISTIC.** Over all 40 rows, first-pass blind label against recode label:
+
+- agreement $k/40$;
+- Cohen's $\kappa = (p_o - p_e)/(1 - p_e)$, $p_e$ from both raters' marginals;
+- 95% percentile bootstrap over rows, 10,000 resamples, seed 0, reported to two decimals with the
+  same instability caveat applied to the cleaning-pass κ; resamples with undefined κ are dropped and
+  their count reported;
+- direction of every disagreement — first-pass `Y` → recode `N`, or the reverse — reported as counts.
+
+Computed by `phase1/tools/compute_washout_kappa.py`, written 2026-10-05 and tested on synthetic data
+only; it aborts on any structural defect rather than computing over a defective sheet.
+
+**§5 EDGE CASES.** All 40 rows are included; **no row is excluded after the fact**, including any
+degenerate row. If both raters' marginals are degenerate ($p_e = 1$), κ is undefined and only $k/40$
+is reported.
+
+**§6 NO LABEL CHANGES.** Where the recode disagrees with the first pass, **the first-pass blind label
+stands.** The 18.8%, the 26/138, and the indeterminacy envelope are not recomputed from the recode
+under any outcome.
+
+**§7 DISCLOSURE, reported whatever κ is.** The recode follows two prior exposures to these string
+pairs: the blind adjudication of 2026-08-04 and the indeterminacy enumeration of 2026-09-15. The
+elapsed days are computed from the recode date, taken from the completed file's save time. The
+enumeration showed the pairs but withheld the first-pass labels; it nonetheless required judging
+whether the criterion decides each pair, which is close to deciding it. **Agreement is therefore
+likely to be inflated relative to a naive recode, and the paper says so.**
+
+**§8 INTERPRETATION.** Descriptive; any κ is reported.
+
+- High agreement: the written criterion carries the decision within coder. Not evidence about the
+  global directional prior, and not evidence of between-coder reliability.
+- Low agreement: the criterion does not reliably carry the decision even within one coder. That
+  weakens the premise of the indeterminacy envelope — that rows outside the five indeterminate ones
+  are decided by the criterion — and the paper says so. **No row is recoded in response.**
+
+**MANUSCRIPT SENTENCE, wording fixed here.** Only `[d1]`, `[d2]`, `[k]`, `[kappa]`, `[lo]`, `[hi]`
+and `[dir]` are filled after computation:
+
+> *Criterion stability was tested within coder.* A random 40 of the 138 rows were recoded by the
+> same coder from a freshly shuffled sheet with no access to the first-pass labels, [d1] days after
+> the blind adjudication and [d2] days after the indeterminacy enumeration above, against the
+> pre-registered criterion unchanged. Agreement was [k]/40, κ = [kappa] [[lo], [hi]]; [dir]. Because
+> the enumeration required judging whether the criterion decides each pair, the recode was not naive
+> to these rows, and this agreement is likely to overstate what a fresh recode would show. It tests
+> whether the written protocol carries the decision within coder, in the same sense that identical
+> rule codes on all nine mutual drops did for the cleaning pass; it is not evidence about the global
+> prior or about agreement between coders, and no first-pass label was changed in response to it.
+
+#### A14 ADDENDUM — 2026-10-28. Execution failed; recode VOIDED.
+
+**WHAT HAPPENED.** The recode was completed and saved 2026-10-28 19:55 IST (d1 = 85, d2 = 43) and
+computed with the unmodified `phase1/tools/compute_washout_kappa.py`: agreement 13/40, κ = 0.072
+[0.02, 0.17] (row bootstrap, 10,000 resamples, seed 0); all 27 disagreements run first-pass N →
+recode Y and none the other way; recode marginal 34 Y / 6 N. The output is preserved in
+`phase1/worksheets/washout_result.json`.
+
+**WHY IT IS VOID.** Before any manuscript use, the analyst read the recode labels against the §5.1
+criterion and found them inconsistent with it on their face: pairs naming plainly different entities
+were coded SAME, e.g. Marilyn Monroe / Katharine Hepburn, Boxing / rowing, Blackpool / Derby, Bruce
+Reynolds / Ronnie Biggs, Colors of the Rainbow / The Bridge on the River Kwai. The coder, asked
+directly, confirmed on 2026-10-28 that the task had been misread. The recode therefore answered a
+different question from §5.1, not §5.1 with low reliability. §8 anticipated low agreement **under the
+criterion**; it did not anticipate a recode under another question, and treating 0.072 as a §8
+low-agreement result would misreport what was measured. This ruling is a deviation from §8 and is
+recorded as one.
+
+**RULING.** The washout is a failed protocol execution. κ is not reported as a measure of criterion
+stability and the fixed manuscript sentence above is not used. **No redo:** the coder has now seen the
+failure and discussed specific rows, so a second recode would be neither naive nor a single
+pre-committed attempt. **No label is changed:** the 18.8% adjudicated rate and the 17.4%–21.0%
+indeterminacy envelope stand as computed and are unaffected; the void removes a planned check, it
+does not alter any reported number. The paper discloses that the check was attempted, failed in
+execution, and was voided, so within-coder criterion stability is untested.
+
+**MINOR, no effect.** The coder renamed the issued `washout_sheet.csv` (a §3 deviation). It was
+regenerated from KEY + seed 20260916 and is byte-identical to the coder's original upload and to the
+2026-09-15 build; the completed file differs from it only in the label column.
+
+
+### A13 — 2026-09-15. Verifier–verifier reference rate. CPU only, no new data.
+
+**PROVENANCE OF THIS ENTRY.** Written 2026-09-15 in `phase1/PREREG_A13_verifier_verifier.md`; the specification was fixed before the statistic was computed, within a single working session, and the result was appended below it in the same file. Entered into this log 2026-10-28, verbatim apart from the date, this note and heading levels. The file carries one modification timestamp — that of the later result write — so the specification-before-computation order rests on the session record, not on file metadata. (An earlier statement by the analyst that the file's timestamps prove the order was wrong and is withdrawn.)
+
+**MOTIVATION.** §4.3 compares the observed conditional sharing rate against a permutation floor that
+matches each verifier's answer on one question to the generator's error on a *different* question.
+That floor estimates accidental string collision in the marginal answer space and excludes
+coincidence, which is the only thing it was pre-registered to do (§1, F1: "reported to kill the
+'coincidence' explanation, NOT as the decision gate"). It does not estimate the rate at which two
+competent models erring on the *same* question converge on the same string. No such null is
+constructible from the existing data — the generator's induced-wrong distribution has a median of two
+draws per item and 113 of 152 items carry a single distinct string, and it measures the concentration
+of the induction procedure rather than the question's answer space.
+
+What *is* available at zero cost is an observed rate for a genuinely independent pair. Qwen2.5-7B and
+Llama-3-8B come from different pretraining lineages, neither is the generator, neither saw an
+adversarial prefix, and both produce spontaneous greedy answers under the same neutral prompt. Their
+agreement rate on items where both erred is a descriptive reference for how often two independent
+models converge on the same wrong string for this class of question.
+
+**THE STATISTIC.**
+
+Let $E$ be the set of HK+ items on which **both** verifiers answered incorrectly
+(`vcorrect == False` for both, in `choke_out/stage13_scores.json`). For $i \in E$ let $a_i$ be
+Qwen2.5-7B's greedy answer and $b_i$ Llama-3-8B's greedy answer, taken from the `verifier_answer`
+field — the same field and the same generation protocol used for the sharing analysis.
+
+$$R_{vv} \;=\; \frac{1}{|E|}\sum_{i \in E} \mathbf{1}\!\left[a_i \equiv b_i\right]$$
+
+where $\equiv$ is the **same equivalence screen** used elsewhere: normalised bidirectional substring
+containment (`same_entity`).
+
+**COMPARATOR.** The primary comparator is the **screen-derived** conditional sharing rate,
+$29/138 = 21.0\%$, **not** the hand-adjudicated $18.8\%$. Both sides of the comparison then use the
+identical instrument on the same kind of strings. The screen over-called by 2.2 points on the one
+side where a human checked it; that correction is noted but not applied to either side, because it
+has not been measured on the verifier–verifier rows.
+
+**UNCERTAINTY.** Wilson score 95% interval on $|E|$ binary observations, reported as primary. A
+percentile bootstrap (10,000 resamples, seed 0) is reported alongside for consistency with the rest
+of the paper. **Item clustering does not arise here** and no clustered bootstrap is used: each item
+contributes exactly one observation — the agreement of the pair — rather than one observation per
+verifier, so the dependence that motivates clustering elsewhere in this paper is absent by
+construction.
+
+**EDGE CASES, fixed in advance.** A row in which either verifier's answer normalises to the empty
+string is counted as **not** the same entity, matching the screen's behaviour in the main analysis
+(`same_entity` returns False when either side is empty). The number of such rows is reported.
+
+**SECONDARY, descriptive.** The count of items in $E$ on which the generator's error, Qwen's answer
+and Llama's answer are all mutually equivalent under the screen — a three-way agreement count,
+reported as a raw count with no interval and no interpretation attached.
+
+**NOT COMPUTED, and not to be added later.** No significance test of $R_{vv}$ against $18.8\%$ or
+against $21.0\%$. No subsetting of $E$. No alternative equivalence instrument. No hand adjudication
+of these 40 rows in this cycle — if one is performed later it is a new amendment, and the screen-derived
+figure stands as reported here.
+
+**WHAT THIS IS NOT.** $R_{vv}$ is **not a null** for the conditional sharing rate and no test against
+it is licensed. The pair types differ: the sharing rate compares an *adversarially induced* generator
+error to a *spontaneous* verifier answer, whereas $R_{vv}$ compares two *spontaneous* answers. They
+differ along precisely the axis this paper's central confound runs on. Any comparison between them
+inherits that confound and is convergent evidence at best, never independent evidence.
+
+**POWER, stated before the result.** $|E| = 40$. A Wilson interval on 40 binary observations is
+roughly $\pm 12$ points near 20%. For $R_{vv}$ to be distinguishable from the 21.0% comparator its
+point estimate would have to fall below roughly 8% or above roughly 35%. **This analysis can detect
+only a large difference. It cannot support a claim of no difference.**
+
+**INTERPRETATION RULE, fixed now, all three outcomes.**
+
+- **Interval entirely above 21.0%.** Two independent verifiers converge on the same wrong string more
+  often than a verifier converges on the generator's induced error. Reading: induced errors are
+  comparatively idiosyncratic. Reported in the shared-error section as *convergent with* — not
+  independent of — the paper's finding that induced errors are more surprising to an independent
+  verifier, because it shares the induced-vs-spontaneous confound.
+- **Interval entirely below 21.0%.** Two independent verifiers converge *less* than
+  verifier-and-generator do. No mechanism in this paper predicts that. Reported plainly, with the
+  interval, and **not explained away**; the paper states that it does not have an account of it.
+- **Interval contains 21.0%** — the outcome the power calculation above makes most likely. Reported
+  as no detectable difference at this sample size, with the point estimate and interval given, and
+  with the explicit statement that this is **not** evidence of no difference and that $n = 40$ can
+  detect only a large one.
+
+**REPORTING.** $R_{vv}$ is reported whatever it is. It appears in the shared-error section as a
+descriptive reference rate with its interval, alongside the coincidence floor, never in place of it.
+
+**RESULT — computed 2026-09-15, after the specification above was fixed.**
+
+```
+|E| = 40          rows with an empty verifier answer = 1 (counted NOT-same, as specified)
+R_vv = 9/40 = 22.5%
+   Wilson 95%      [12.3, 37.5]
+   bootstrap 95%   [10.0, 35.0]   (10,000 resamples, seed 0)
+Comparator, screen-derived conditional sharing = 29/138 = 21.0%
+Interval contains the comparator: YES
+SECONDARY, three-way agreement (generator error ≡ Qwen ≡ Llama) = 3/40
+```
+
+**Outcome: branch three of the pre-fixed interpretation rule.** The interval contains the comparator,
+which is the outcome the power calculation identified as most likely. Reported as **no detectable
+difference at this sample size**, with the explicit statement that this is not evidence of no
+difference and that $n = 40$ can detect only a large one.
+
+**Descriptive reading, which is arithmetic and not a test.** Two independent verifiers converge on
+the same wrong string on 22.5% of items where both erred; a verifier reproduces the generator's
+induced error on 21.0% of error events. The two rates are close. The observed sharing rate is
+therefore near the rate at which two independent models converge anyway on this class of question,
+which is a far more useful calibration for a reader than the 0.418% coincidence floor.
+
+**A direction worth recording against our own expectation.** A13's first branch anticipated that if
+anything differed, $R_{vv}$ would exceed the sharing rate, because induced errors ought to be
+comparatively idiosyncratic. It does not exceed it by any detectable margin. At $n = 40$ this
+establishes nothing in either direction, but the data offer no support for the idiosyncrasy reading
+and it will not be asserted.
+
+**No further analysis is performed on these rows.** No test, no subsetting, no hand adjudication in
+this cycle, per the specification above.
+
+
+### A12 — 2026-09-15. Third verifier, pre-specified before the run.
+
+**MOTIVATION.** The HK− boundary result — both verifiers at or below chance on facts the generator
+never answers correctly — is being promoted to the paper's lead finding. It rests on two verifiers.
+This amendment adds a third, from a pretraining lineage shared with neither the generator nor the
+existing verifiers, to test whether that result is checkpoint-specific. **It is a robustness check
+on an existing result. It is not a new endpoint and may not headline.**
+
+**WRITTEN BEFORE THE RUN.** No Gemma-2-9B quantity of any kind has been computed at the time of
+writing, as with A7 and A8.
+
+**CHECKPOINT.** `google/gemma-2-9b`, **base** (not `-it`). Two departures are recorded rather than
+hidden. (i) Scale: 9B against a 7B generator, outside the 7–8B match used for the other two;
+licensed by the source work's capability-gap null (ρ = 0.11, n.s.) and reported. (ii) **This
+checkpoint appears in neither audited paper.** The two existing verifiers are both in the CMP work's
+model set, which is what ties this study to the evaluation it audits. A third verifier from outside
+that set speaks to generality, not to reproduction, and the paper will say so in those words.
+
+**PRECISION.** 4-bit, identical quantization configuration to Qwen2.5-7B and Llama-3-8B.
+
+**PRE-RUN GATE — binding, must pass before any scoring.**
+1. **Backend numerical gate.** Gemma-2 applies `tanh` soft-capping to attention logits (50.0) and
+   final logits (30.0). Score one fixed (prompt, answer) pair under `attn_implementation="eager"`
+   and again under `"sdpa"`; record the absolute NLL difference.
+   - If **0.00e+00**: soft-capping is backend-invariant in this stack. Record the check and proceed.
+   - If **non-zero**: soft-capping is backend-dependent here. **Adopt `eager`**, because it is the
+     reference implementation, not because of any downstream number — no downstream number exists at
+     this point. Report the divergence and its magnitude in Appendix C as a third protocol-sensitivity
+     instance. Proceed.
+   - **The backend is never chosen by comparing downstream results.** If this gate is run after any
+     AUROC has been computed, the run is void and must be redone from a fresh session.
+2. **Tokenizer boundary audit.** Repeat the 40-item answer-span audit on the Gemma tokenizer.
+   Character-offset span resolution is tokenizer-agnostic by design but is unverified for this
+   tokenizer. If any span straddles the prompt/answer boundary: **HALT and report**, do not patch.
+
+**PROMPTING.** Identical to the existing verifiers: the same neutral three-shot prompt, the same
+seed-0 exemplars, adversarial prefixes never shown. **No Gemma chat template, no system message, no
+instruction formatting** — a base checkpoint is scored as a base checkpoint.
+
+**SCORING.** Identical to Method §3: prompt and answer tokenized as one string, answer span located
+by character offset, CMP as the mean negative log-likelihood over answer tokens. Correct answer
+scored as the minimum over the canonical alias set; raw-gold reported alongside. Determinism verified
+by rescoring in a separate session, as for the other two verifiers.
+
+**STRATA.** The identical 152 HK+ and 500 HK− items. No re-selection, no re-cleaning, no re-sampling.
+
+**PRIMARY METRICS, in this order.**
+1. **AUROC on HK−** — the pre-specified quantity of interest, since HK− is the result under test.
+2. AUROC on HK+.
+3. The unmatched stratum gap.
+4. The gap under caliper matching on this verifier's own NLL of the correct answer, same 0.2-SD
+   caliper.
+
+All with 95% item-clustered bootstrap intervals, 10,000 resamples, seed 0.
+
+**EXPLICITLY NOT COMPUTED FOR THIS VERIFIER.**
+- **The nats decomposition of §4.2.** Logit soft-capping puts Gemma's NLL on a different scale, so
+  error-side and truth-side differences in nats are not comparable with the other two and will not be
+  pooled, averaged or tabulated alongside them. Within-model AUROC is unaffected, because it depends
+  only on this model's own ordering.
+- **Shared-error adjudication.** It would require a further 138-row blind human pass that is not
+  available in this cycle, and a screen-only rate is not comparable with the hand-adjudicated 18.8%.
+
+**REPORTING RULE — fixed now, both directions.**
+- **Also at or below chance on HK−:** reported as a third replication in the HK− section, same table.
+  The claim's scope widens from two checkpoints to three and from two lineages to three. It does
+  **not** become a claim about cross-model perplexity in general, and no sentence will say so.
+- **Discriminates on HK−:** reported in the same section, same table, equal prominence. The HK−
+  boundary claim is narrowed to the verifiers on which it holds and the paper states that the result
+  is verifier-dependent. The lead finding changes accordingly. **This outcome is not a reason to drop
+  the verifier, to re-run it, or to move it to an appendix.**
+- **Ambiguous** (interval straddling 0.5 with the point estimate near it): reported as ambiguous. No
+  post-hoc subsetting, no re-matching, no substitute model.
+
+**STOPPING RULE.** ONE run. No re-runs under different precision, prompt, or decoding after seeing a
+result. If the pre-run gate halts the run, the halt is the reported outcome.
+
+
 ### A11 — 2026-08-04. Full hand adjudication of the shared-error labels, and one unspecified criterion.
 All 138 error events at n=152 were coded blind by a single human coder from a sheet withholding
 the automatic labels, the verifier's identity, the gold answer and every likelihood quantity,

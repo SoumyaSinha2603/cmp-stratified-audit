@@ -1,0 +1,19 @@
+{
+ "n_error_events": 138,
+ "N_indeterminate": 5,
+ "indeterminate_rows": {
+  "S0024": "T2",
+  "S0052": "T1",
+  "S0058": "T5",
+  "S0080": "T2",
+  "S0132": "T2"
+ },
+ "determinate_same_base": 24,
+ "Y_lower_all_indet_not_same": "24/138 = 17.4%",
+ "X_upper_all_indet_same": "29/138 = 21.0%",
+ "blind_coding": "26/138 = 18.8%",
+ "envelope_width_points": 3.6,
+ "labels_changed": 0,
+ "taxonomy_frozen_before_examination": true,
+ "note": "X-set and the screen-derived 29 are numerically equal but differ by one row in each direction (X adds S0058, screen adds S0026)."
+}

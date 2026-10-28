@@ -1,0 +1,58 @@
+{
+ "amendment": "A14",
+ "n": 40,
+ "agreement": 13,
+ "kappa": 0.07216494845360823,
+ "p_o": 0.325,
+ "p_e": 0.2725,
+ "bootstrap": {
+  "lo": 0.01785714285714287,
+  "hi": 0.17322834645669288,
+  "resamples": 10000,
+  "seed": 0,
+  "undefined_dropped": 0
+ },
+ "disagreements": {
+  "first_Y_recode_N": [],
+  "first_N_recode_Y": [
+   "S0060",
+   "S0067",
+   "S0014",
+   "S0091",
+   "S0026",
+   "S0038",
+   "S0116",
+   "S0065",
+   "S0081",
+   "S0005",
+   "S0019",
+   "S0033",
+   "S0134",
+   "S0087",
+   "S0085",
+   "S0020",
+   "S0138",
+   "S0037",
+   "S0043",
+   "S0009",
+   "S0049",
+   "S0051",
+   "S0002",
+   "S0084",
+   "S0080",
+   "S0012",
+   "S0027"
+  ]
+ },
+ "labels_changed": 0,
+ "exclusions": 0,
+ "status": "VOIDED 2026-10-28 \u2014 failed protocol execution: recode performed under a misread task (coder-confirmed); labels inconsistent with the \u00a75.1 criterion on their face. Not a reliability estimate; kappa not reported in the manuscript. No redo. No label changed. See PREREG_Stage5_Reanalysis.md \u00a77, A14 ADDENDUM.",
+ "recode_saved": "2026-10-28 19:55 IST",
+ "d1_days_since_blind_adjudication": 85,
+ "d2_days_since_indeterminacy": 43,
+ "issued_sheet_integrity": "issued sheet regenerated from KEY + seed 20260916; byte-identical to the coder's uploaded original and to the 2026-09-15 build; completed file differs only in the last column",
+ "status_history": [
+  "HELD 2026-10-28 (pending decision)",
+  "VOIDED 2026-10-28"
+ ]
+}

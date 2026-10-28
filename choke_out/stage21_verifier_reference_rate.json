@@ -1,0 +1,22 @@
+{
+ "amendment": "A13",
+ "E": 40,
+ "same": 9,
+ "R_vv": 0.225,
+ "rows_with_empty_verifier_answer": 1,
+ "wilson95_pct": [
+  12.3,
+  37.5
+ ],
+ "bootstrap95_pct": [
+  10.0,
+  35.0
+ ],
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 0
+ },
+ "comparator_screen_conditional_sharing": "29/138 = 21.0%",
+ "interval_contains_comparator": true,
+ "secondary_threeway_agreement": 3
+}
